@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-color="black">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ahmed Bouhoula</title>
+  <meta name="description" content="Ahmed Bouhoula, doctoral student in the Information Security Group at ETH Zurich.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    {
+      const { classList, dataset } = document.documentElement;
+      const systemDark = matchMedia('(prefers-color-scheme: dark)').matches;
+      let saved = {};
+      try { saved = localStorage; } catch {}
+      if (saved.dark ? saved.dark === 'on' : systemDark) classList.add('dark');
+      if (saved.color) dataset.color = saved.color;
+      if (dataset.color === 'black') classList.add('glitch');
+    }
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="grid" aria-hidden="true"></canvas>
+  <div class="page">
+    <header>
+      <div class="name block">
+        <div class="looks">
+          <button type="button" class="gear" aria-label="Settings">
+            <svg viewBox="-100 -100 200 200" stroke-width="13" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13.5 -67.7L10.1 -91.4L-10.1 -91.4L-13.5 -67.7L-38.3 -57.4L-57.5 -71.8L-71.8 -57.5L-57.4 -38.3L-67.7 -13.5L-91.4 -10.1L-91.4 10.1L-67.7 13.5L-57.4 38.3L-71.8 57.5L-57.5 71.8L-38.3 57.4L-13.5 67.7L-10.1 91.4L10.1 91.4L13.5 67.7L38.3 57.4L57.5 71.8L71.8 57.5L57.4 38.3L67.7 13.5L91.4 10.1L91.4 -10.1L67.7 -13.5L57.4 -38.3L71.8 -57.5L57.5 -71.8L38.3 -57.4zM28 0a28 28 0 1 0-56 0a28 28 0 1 0 56 0z"/>
+            </svg>
+          </button>
+          <button type="button" class="theme" aria-label="Dark mode" aria-pressed="false">
+            <svg viewBox="-12 -12 24 24" aria-hidden="true">
+              <circle r="8"/>
+              <circle class="shadow" r="6.75"/>
+            </svg>
+          </button>
+          <div class="colors" role="group" aria-label="Colors">
+            <span class="ring"></span>
+            <button type="button" class="color" data-color="black" aria-label="Black" title="Black"></button>
+            <button type="button" class="color" data-color="blue" aria-label="Blue" title="Blue"></button>
+            <button type="button" class="color" data-color="github" aria-label="GitHub" title="GitHub"></button>
+            <button type="button" class="color" data-color="monokai" aria-label="Monokai" title="Monokai"></button>
+            <button type="button" class="color" data-color="solarized" aria-label="Solarized" title="Solarized"></button>
+            <button type="button" class="color" data-color="dracula" aria-label="Dracula" title="Dracula"></button>
+          </div>
+        </div>
+        <h1>Ahmed Bouhoula</h1>
+      </div>
+      <div class="bio block">
+        <p>I am a doctoral student in the Department of Computer Science at ETH Zurich. I am part of the <a href="https://infsec.ethz.ch/">Information Security Group</a>, supervised by <a href="https://people.inf.ethz.ch/basin/">Prof.&nbsp;David&nbsp;Basin</a>.</p>
+        <p>I study web privacy, measuring at scale how websites comply with data protection law. I also work on applying large language models to security and formal methods.</p>
+      </div>
+    </header>
+
+    <main>
+      <h2 class="block">Publications</h2>
+      <ol class="entries">
+        <li class="block">
+          <span class="year">2026</span>
+          <div>
+            <h3>LLMs are Zero-Shot Cryptographic Protocol Verifiers</h3>
+            <p>François&nbsp;Hublet, <b>Ahmed&nbsp;Bouhoula</b>, Xenia&nbsp;Hofmeier, Felix&nbsp;Linker, David&nbsp;Basin</p>
+            <p class="links">
+              <a href="https://eprint.iacr.org/2026/3467">Preprint</a>
+              <a href="https://github.com/taminator-prover/taminator">Code</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@misc{cryptoeprint:2026/3467,
+  author = {François Hublet and Ahmed Bouhoula and Xenia Hofmeier and Felix Linker and David Basin},
+  title = {{LLMs} are Zero-Shot Cryptographic Protocol Verifiers},
+  howpublished = {Cryptology {ePrint} Archive, Paper 2026/3467},
+  year = {2026},
+  url = {https://eprint.iacr.org/2026/3467}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2026</span>
+          <div>
+            <h3>TL;QR: Querying Temporal Discursive Patterns in Textual Corpora</h3>
+            <p>François&nbsp;Hublet, Vladimir&nbsp;Krsmanović, Jesús&nbsp;Solano, <b>Ahmed&nbsp;Bouhoula</b>, Ana&nbsp;Oliveira&nbsp;da&nbsp;Costa</p>
+            <p class="links">
+              <span>EACL 2027</span>
+              <a href="https://arxiv.org/pdf/2610.15712">PDF</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@misc{hublet2026tlqr,
+  author = {François Hublet and Vladimir Krsmanović and Jesús Solano and Ahmed Bouhoula and Oliveira da Costa, Ana},
+  title = {{TL;QR}: Querying Temporal Discursive Patterns in Textual Corpora},
+  year = {2026},
+  eprint = {2610.15712},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  note = {To appear at EACL 2027},
+  url = {https://arxiv.org/abs/2610.15712}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2026</span>
+          <div>
+            <h3>Detecting and Measuring Client- and Server-Side Google Tag Manager and its Tags in 80K Websites</h3>
+            <p>Gilles&nbsp;Mertens, Nataliia&nbsp;Bielova, Vincent&nbsp;Roca, <b>Ahmed&nbsp;Bouhoula</b>, Marouane&nbsp;Akassab</p>
+            <p class="links">
+              <span>ACM CCS</span>
+              <a href="https://hal.science/hal-05466083/document">PDF</a>
+              <a href="https://dl.acm.org/doi/10.1145/3830454.3832736">ACM</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@inproceedings{mertens2026detecting,
+  author = {Gilles Mertens and Nataliia Bielova and Vincent Roca and Ahmed Bouhoula and Marouane Akassab},
+  title = {Detecting and Measuring Client- and Server-Side {Google Tag Manager} and its Tags in {80K} Websites},
+  booktitle = {Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security (CCS '26)},
+  address = {The Hague, Netherlands},
+  year = {2026},
+  publisher = {ACM},
+  doi = {10.1145/3830454.3832736}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2026</span>
+          <div>
+            <h3>Markets for Consent</h3>
+            <p>Amit&nbsp;Zac, Karel&nbsp;Kubicek, <b>Ahmed&nbsp;Bouhoula</b>, Stefan&nbsp;Bechtold</p>
+            <p class="links">
+              <span>Working paper</span>
+              <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6261498">SSRN</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@misc{zac2026markets,
+  author = {Amit Zac and Karel Kubicek and Ahmed Bouhoula and Stefan Bechtold},
+  title = {Markets for Consent},
+  howpublished = {SSRN Working Paper 6261498},
+  year = {2026},
+  doi = {10.2139/ssrn.6261498}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2024</span>
+          <div>
+            <h3>Automated Large-Scale Analysis of Cookie Notice Compliance</h3>
+            <p><b>Ahmed&nbsp;Bouhoula</b>, Karel&nbsp;Kubicek, Amit&nbsp;Zac, Carlos&nbsp;Cotrini, David&nbsp;Basin</p>
+            <p class="links">
+              <span>USENIX Security</span>
+              <a href="https://www.usenix.org/system/files/usenixsecurity24-bouhoula.pdf">PDF</a>
+              <a href="https://www.usenix.org/conference/usenixsecurity24/presentation/bouhoula">USENIX</a>
+              <a href="https://github.com/bouhoula/alsacnc">Code</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@inproceedings{bouhoula2024automated,
+  author = {Ahmed Bouhoula and Karel Kubicek and Amit Zac and Carlos Cotrini and David Basin},
+  title = {Automated {Large-Scale} Analysis of Cookie Notice Compliance},
+  booktitle = {33rd USENIX Security Symposium (USENIX Security 24)},
+  year = {2024},
+  isbn = {978-1-939133-44-1},
+  address = {Philadelphia, PA},
+  pages = {1723--1739},
+  url = {https://www.usenix.org/conference/usenixsecurity24/presentation/bouhoula},
+  publisher = {USENIX Association},
+  month = aug
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2024</span>
+          <div>
+            <h3>Automating Website Registration for Studying GDPR Compliance</h3>
+            <p>Karel&nbsp;Kubicek, Jakob&nbsp;Merane, <b>Ahmed&nbsp;Bouhoula</b>, David&nbsp;Basin</p>
+            <p class="links">
+              <span>WWW</span>
+              <a href="https://karelkubicek.github.io/assets/pdf/Automating_Website_Registration_for_Studying_GDPR_Compliance.pdf">PDF</a>
+              <a href="https://dl.acm.org/doi/10.1145/3589334.3645709">ACM</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@inproceedings{kubicek2024automating,
+  author = {Karel Kubicek and Jakob Merane and Ahmed Bouhoula and David Basin},
+  title = {Automating Website Registration for Studying {GDPR} Compliance},
+  booktitle = {Proceedings of the ACM Web Conference 2024},
+  pages = {1295--1306},
+  year = {2024},
+  publisher = {ACM},
+  address = {New York, NY, USA},
+  doi = {10.1145/3589334.3645709}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2016</span>
+          <div>
+            <h3>A Security Policy Query Engine for Fully Automated Resolution of Anomalies in Firewall Configurations</h3>
+            <p><b>Ahmed&nbsp;Bouhoula</b>, Anis&nbsp;Yazidi</p>
+            <p class="links">
+              <span>IEEE NCA</span>
+              <a href="https://ieeexplore.ieee.org/document/7778596">IEEE</a>
+              <button type="button" class="bibtex" aria-live="polite" title="Copy BibTeX" data-bibtex="@inproceedings{bouhoula2016security,
+  author = {Ahmed Bouhoula and Anis Yazidi},
+  title = {A Security Policy Query Engine for Fully Automated Resolution of Anomalies in Firewall Configurations},
+  booktitle = {2016 IEEE 15th International Symposium on Network Computing and Applications (NCA)},
+  pages = {76--80},
+  year = {2016},
+  publisher = {IEEE},
+  doi = {10.1109/NCA.2016.7778596}
+}">BibTeX</button>
+            </p>
+          </div>
+        </li>
+      </ol>
+
+      <h2 class="block">Education</h2>
+      <ol class="entries compact">
+        <li class="block">
+          <span class="year">2022–<span class="unknown">...</span></span>
+          <div>
+            <h3>Doctoral student</h3>
+            <p><a href="https://ethz.ch/en.html">ETH Zurich</a></p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2020–22</span>
+          <div>
+            <h3>M.Sc. Computer Science</h3>
+            <p><a href="https://ethz.ch/en.html">ETH Zurich</a></p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2017–20</span>
+          <div>
+            <h3><i>Cycle ingénieur</i></h3>
+            <p><a href="https://www.polytechnique.edu/en">École Polytechnique</a></p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2015–17</span>
+          <div>
+            <h3><i>Prépa</i> (MP)</h3>
+            <p><a href="https://louislegrand.fr">Lycée Louis-le-Grand</a></p>
+          </div>
+        </li>
+      </ol>
+
+      <h2 class="block">Experience</h2>
+      <ol class="entries compact">
+        <li class="block">
+          <span class="year">2021–<span class="unknown">...</span></span>
+          <div>
+            <h3>Teaching</h3>
+            <p><a href="https://ethz.ch/en.html">ETH Zurich</a></p>
+            <p>Algorithms Lab, Formal Methods and Functional Programming,<br>Advanced Machine Learning, Security&nbsp;Engineering</p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2020</span>
+          <div>
+            <h3>Software engineering intern</h3>
+            <p><a href="https://www.uber.com/ch/en/elevate/vision/">Uber Elevate</a>, Paris</p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2019</span>
+          <div>
+            <h3>Software engineering intern</h3>
+            <p><a href="https://www.uber.com/ch/en/elevate/vision/">Uber Elevate</a>, Paris and San Francisco</p>
+          </div>
+        </li>
+      </ol>
+
+      <h2 class="block">Honours</h2>
+      <ol class="entries compact">
+        <li class="block">
+          <span class="year">2017</span>
+          <div>
+            <h3>ICPC Southwestern Europe Regional Contest (SWERC)</h3>
+            <p>Bronze medal, with <a href="https://www.polytechnique.edu/en">École Polytechnique</a></p>
+          </div>
+        </li>
+        <li class="block">
+          <span class="year">2014–15</span>
+          <div>
+            <h3>International Olympiad in Informatics (IOI)</h3>
+            <p>Contestant for Tunisia, ranked first nationally</p>
+          </div>
+        </li>
+      </ol>
+
+      <h2 class="block">Contact</h2>
+      <div class="contact block">
+        <div class="email"><div class="address" role="img" aria-label="Email address, shown as an image"></div></div>
+        <p class="profiles">
+          <a href="https://github.com/bouhoula"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
+          <a href="https://orcid.org/0000-0002-5549-4568"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-2.016-1.284-3.722-4.097-3.722h-2.222z"/></svg>ORCID</a>
+        </p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
